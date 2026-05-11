@@ -1,0 +1,1 @@
+DEFAULT_PROMPT = "Order the cheapest eggs, Amul butter 500g, and 2L Amul milk. Keep it under ₹400."
